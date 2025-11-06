@@ -175,7 +175,7 @@ node <your_file.js>
 
 make a github repo for the react website project or clone [template](https://github.com/W-Samik/background_remover) or download the [vercel_template.zip](vercel_template.zip) from gradio github repository.
 
-we will do the inference using the [infrence.js Script](#making-inference-script) as follows in our template.
+we will do the inference using the [infrence.js Script](#4-making-inference-script) as follows in our template.
 
 
 ```jsx
@@ -231,5 +231,13 @@ OR
 git clone https://github.com/W-Samik/background_remover.git
 ```
 
+<br>
+<div style="text-align: center;">
+!To take a look at the finished template!
+</div>
+<br>
+<div style="text-align: center;">
+  <a href="https://background-remover-kappa-nine.vercel.app/">Visit</a>
+</div>
 
 
